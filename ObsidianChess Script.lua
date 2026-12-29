@@ -1,4 +1,7 @@
 --!nocheck
+
+-- FREE OPENSOURCE FOR YOU
+
 -- ObsidianChess | Updated Core (13 Fixes) + Match Color Prompt + Passive Match UUID Anchor + Overlay Simple (No Key)
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
